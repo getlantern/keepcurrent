@@ -1,6 +1,6 @@
 module github.com/getlantern/keepcurrent
 
-go 1.24.0
+go 1.25
 
 require (
 	github.com/mholt/archives v0.1.5
@@ -16,7 +16,7 @@ require (
 	github.com/davecgh/go-spew v1.1.1 // indirect
 	github.com/dsnet/compress v0.0.2-0.20230904184137-39efe44ab707 // indirect
 	github.com/hashicorp/golang-lru/v2 v2.0.7 // indirect
-	github.com/klauspost/compress v1.18.0 // indirect
+	github.com/klauspost/compress v1.20.2 // indirect
 	github.com/klauspost/pgzip v1.2.6 // indirect
 	github.com/kr/pretty v0.3.0 // indirect
 	github.com/mikelolasagasti/xz v1.0.1 // indirect
